@@ -250,10 +250,6 @@ npm start
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 👨‍💻 Author
-
-**Ankush Sph**
-- GitHub: [@Ankushsph](https://github.com/Ankushsph)
 
 ## 🙏 Acknowledgments
 
@@ -263,13 +259,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **OpenCV** - For computer vision capabilities
 - **Tailwind CSS** - For the utility-first CSS framework
 
-## 📞 Support
-
-If you encounter any issues or have questions:
-
-1. Check the [Issues](https://github.com/Ankushsph/petrol-pump-management/issues) page
-2. Review the [OCR-SETUP.md](./OCR-SETUP.md) for OCR-related issues
-3. Create a new issue with detailed information
 
 ## 🔄 Version History
 
@@ -282,3 +271,4 @@ If you encounter any issues or have questions:
 ---
 
 **Made with ❤️ for efficient petrol pump management**
+
