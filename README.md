@@ -1,3 +1,7 @@
+## 🎥 Project Demo
+
+https://github.com/user-attachments/assets/3f07420e-84e1-4273-88d9-917a2bdbebb5
+
 # Petrol Pump Management System
 
 A comprehensive web application for managing petrol pump operations with advanced analytics, receipt scanning, and intelligent business insights.
@@ -271,4 +275,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Made with ❤️ for efficient petrol pump management**
+
 
